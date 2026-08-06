@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+.env
+.env.*
+.venv/
+venv/
+instance/
+.pytest_cache/
+.DS_Store
+*.sqlite3
+*.db
+*.pdf
+# Ignore CSV files by default
+*.csv
